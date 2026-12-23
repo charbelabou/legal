@@ -1,0 +1,30 @@
+/* Shu el So2al? legal pages, in the game's own colours and fonts (design/tokens.ts). Figtree is the game talking,
+   Caveat Brush is people writing. Both are self-hosted (OFL included), so these pages make no third-party requests. */
+@font-face { font-family: "Figtree"; src: url(assets/Figtree-Black.ttf) format("truetype"); font-weight: 900; font-display: swap; }
+@font-face { font-family: "Caveat Brush"; src: url(assets/CaveatBrush.ttf) format("truetype"); font-weight: 400; font-display: swap; }
+:root { --table: #FF6A3D; --ink: #24082E; --paper: #FFFFFF; --marker: #FFF04D; --red: #C62600; --tint: #F3ECF6; --muted: #6B5573;
+  --display: "Figtree", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--table); color: var(--ink); font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+.wrap { max-width: 720px; margin: 0 auto; padding: 36px 16px 56px; }
+header { text-align: center; }
+.brand { font: 900 40px/1.1 var(--display); letter-spacing: -.035em; }
+.tagline { display: inline-block; margin: 14px 0 0; padding: 4px 16px 6px; background: var(--marker); border-radius: 12px; font: 400 24px/1.2 "Caveat Brush", cursive; }
+h1 { font: 900 32px/1.15 var(--display); letter-spacing: -.03em; text-align: center; margin: 30px 0 6px; }
+.updated { text-align: center; font-size: 14px; margin: 0 0 20px; }
+.card { background: var(--paper); border-radius: 24px; padding: 6px 22px 26px; overflow-wrap: anywhere;
+  box-shadow: 0 2px 5px rgba(60,10,0,.16), 0 22px 34px -20px rgba(60,10,0,.55); }
+h1 + .card { margin-top: 22px; }
+.card > p:first-child { margin-top: 20px; }
+h2 { font: 900 22px/1.25 var(--display); letter-spacing: -.02em; margin: 30px 0 8px; }
+h2 + p, h2 + ul, h2 + ol { margin-top: 0; }
+ul, ol { padding-left: 22px; }
+li { margin: 8px 0; }
+li::marker { color: var(--red); font-weight: 700; }
+a { color: var(--red); font-weight: 600; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+.cta-row { text-align: center; margin: 26px 0 4px; }
+.button { display: inline-flex; align-items: center; min-height: 56px; padding: 0 30px; background: var(--ink); color: var(--paper);
+  border-radius: 20px; font: 900 18px/1 var(--display); text-decoration: none; }
+.button:focus-visible { border-radius: 20px; }
+@media (min-width: 560px) { .brand { font-size: 56px; } .card { padding: 8px 38px 34px; } }
