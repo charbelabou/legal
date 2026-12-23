@@ -1,0 +1,91 @@
+/* Crack It Again legal pages, in the game's own six colours (Art/CIAPalette.h): flat toy shapes with a thick navy
+   outline, like Gus. Fredoka is the game's font, self-hosted (assets/Fredoka-OFL.txt), so visiting these pages makes
+   no third-party requests. */
+@font-face {
+  font-family: "Fredoka";
+  src: url(assets/Fredoka-SemiBold.ttf) format("truetype");
+  font-weight: 600;
+  font-display: swap;
+}
+
+:root {
+  --mint: #4FD1A5;
+  --yellow: #FFC83D;
+  --tomato: #F2545B;
+  --navy: #1E2A4A;
+  --cream: #FFF4DC;
+  --grape: #8A5CF6;
+  --display: "Fredoka", "Arial Rounded MT Bold", system-ui, sans-serif;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--mint);
+  color: var(--navy);
+  font: 16px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* A strip of the palette across the top */
+.strip {
+  height: 14px;
+  border-bottom: 4px solid var(--navy);
+  background: linear-gradient(90deg, var(--yellow) 0 25%, var(--tomato) 25% 50%, var(--cream) 50% 75%, var(--grape) 75%);
+}
+
+.wrap { max-width: 720px; margin: 0 auto; padding: 28px 16px 56px; }
+
+/* The name on a yellow plate, outlined like everything in the game */
+header { text-align: center; padding: 4px 0 8px; }
+.brand {
+  display: inline-block;
+  padding: 10px 24px 12px;
+  background: var(--yellow);
+  border: 4px solid var(--navy);
+  border-radius: 22px;
+  box-shadow: 0 6px 0 var(--navy);
+  font: 600 32px/1.1 var(--display);
+}
+
+h1 { font: 600 32px/1.2 var(--display); text-align: center; margin: 24px 0 6px; }
+.updated { text-align: center; font-size: 14px; margin: 0 0 22px; }
+
+.card {
+  background: var(--cream);
+  border: 4px solid var(--navy);
+  border-radius: 24px;
+  padding: 4px 20px 24px;
+  box-shadow: 0 6px 0 var(--navy);
+  overflow-wrap: anywhere;
+}
+h1 + .card { margin-top: 22px; }
+.card > p:first-child { margin-top: 20px; }
+
+h2 { font: 600 22px/1.25 var(--display); margin: 30px 0 8px; }
+h2 + p, h2 + ul { margin-top: 0; }
+ul { padding-left: 22px; }
+li { margin: 8px 0; }
+li::marker { color: var(--tomato); }
+a { color: var(--navy); font-weight: 600; text-underline-offset: 3px; }
+a:focus-visible { outline: 3px solid var(--grape); outline-offset: 3px; border-radius: 4px; }
+
+/* The main button, like the ones beside Gus */
+.cta-row { text-align: center; margin: 26px 0 4px; }
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  min-height: 52px; padding: 0 30px;
+  background: var(--yellow); color: var(--navy);
+  border: 4px solid var(--navy); border-radius: 999px;
+  font: 600 18px/1 var(--display); text-decoration: none;
+}
+.button:hover { background: var(--mint); }
+.button:focus-visible { border-radius: 999px; }
+
+/* The licence notices are shown exactly as they are written */
+.notices { font: 12px/1.5 ui-monospace, Consolas, Menlo, monospace; white-space: pre-wrap; margin: 20px 0 0; }
+
+@media (min-width: 560px) {
+  .brand { font-size: 44px; }
+  .card { padding: 4px 36px 32px; }
+}
